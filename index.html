@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Periodic Quest: learn the periodic table by playing</title>
+  <meta name="description" content="A free game-based way to learn the periodic table. Match symbols, build the table, sort families, solve element mysteries and earn XP.">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚛️%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+  <header class="topbar">
+    <a class="logo" href="#/" aria-label="Periodic Quest home"><span class="logo-atom">⚛️</span> Periodic Quest</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-route="home">Games</a>
+      <a href="#/explore" data-route="explore">Explore</a>
+    </nav>
+    <div class="hud-top">
+      <div class="level">
+        <span id="hud-level">Lv 1</span>
+        <div class="bar" role="progressbar" aria-label="Progress to next level"><div id="hud-fill"></div></div>
+      </div>
+      <span id="hud-xp" class="xp">0 XP</span>
+      <button id="sound-btn" class="icon-btn" type="button" aria-label="Toggle sound">🔊</button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"><noscript><p style="padding:2rem">Periodic Quest needs JavaScript. Please turn it on and reload.</p></noscript></main>
+  <div id="toasts" aria-live="polite"></div>
+
+  <footer class="footer">
+    <p>Periodic Quest · Your progress is saved on this device only. No sign-up, no ads.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/games.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
